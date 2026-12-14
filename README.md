@@ -1,8 +1,9 @@
-\<h1 align="center">Hi 👋, I'm Yogini Gulve\</h1>
+# Hi 👋, I'm Yogini Gulve
 
-\<h3 align="center">Java Full Stack Developer | Backend Developer | Software Developer\</h3>
+### Java Full Stack Developer | Backend Developer | Software Developer
 
-\<h3 align="center">Building Real World Projects 🚀\</h3>
+Building Practical Applications | Learning New Technologies | Solving Problems
+
 
 ---
 

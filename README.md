@@ -4,90 +4,83 @@
 
 Building Practical Applications | Learning New Technologies | Solving Problems
 
-
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 BCA Graduate (2025).
-- 💻 Passionate about Software Development and Java Programming.
+- 💻 Interested in Software Development and Backend Development.
 - ☕ Working with Core Java and Advanced Java.
 - 🌱 Learning and improving my skills in Spring Boot and Hibernate.
-- 🗄️ Interested in Database Management using MySQL.
-- ⚛️ Familiar with Frontend Development using React.js.
-- 🚀 Building practical applications and real-world projects.
+- 🗄️ Familiar with MySQL and Database Management.
+- ⚛️ Interested in Frontend Development using React.
+- 🚀 Building real-world projects to improve my development skills.
 - 🎯 My goal is to become a skilled Software Developer.
 
 ---
 
 ## 🛠️ Languages and Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,html,css,javascript,react,bootstrap,git,github,vscode,eclipse,postman](https://skillicons.dev/icons?i=java,spring,mysql,html,css,javascript,react,bootstrap,git,github,vscode,eclipse,postman)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/JAVA-CORE%20%26%20ADVANCED-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/JAVA-CORE%20%26%20ADVANCED-orange?style=for-the-badge\&logo=openjdk)" />
-&#x20; \<img src="[https://img.shields.io/badge/BACKEND-DEVELOPMENT-blue?style=for-the-badge](https://img.shields.io/badge/BACKEND-DEVELOPMENT-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/SPRING%20BOOT-Framework-green?style=for-the-badge&logo=springboot](https://img.shields.io/badge/SPRING%20BOOT-Framework-green?style=for-the-badge\&logo=springboot)" />
-&#x20; \<img src="[https://img.shields.io/badge/PROJECTS-Development-purple?style=for-the-badge](https://img.shields.io/badge/PROJECTS-Development-purple?style=for-the-badge)" />
-\</p>
+- Java
+- Spring Boot
+- Hibernate
+- Spring MVC
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Bootstrap
+- Git
+- GitHub
+- Eclipse
+- VS Code
+- Postman
 
 ---
 
 ## 🚀 My Projects
 
 ### 1. Employee Management System
-
-- Application focused on managing employee information and records.
-- Tech Stack: Java.
+An application focused on managing employee information and performing employee-related operations.
 
 ### 2. Employee CRUD Application
-
-- Full-stack application for performing Create, Read, Update and Delete operations.
-- Frontend and Backend maintained separately.
+A full-stack application for managing employee records with frontend and backend integration.
 
 ### 3. Uber Application
-
-- Application based on an online cab booking platform concept.
-- Tech Stack: Java.
+A project based on an online cab booking application concept.
 
 ### 4. Zomato Application
+A project based on an online food ordering application concept.
 
-- Application based on an online food ordering platform concept.
+### 5. SamStack – Student Management System
+A student management application developed using Java, Spring Boot, MySQL and React.
 
-### 5. Event Management & Booking Platform
-
-- Application for managing events and handling event bookings.
-- Tech Stack: Java, Spring MVC, React.js, Spring Boot.
-
-### 6. Student Management System
-
-- Application designed to manage student information and records.
-- Tech Stack: Java, MySQL, HTML, CSS, JavaScript.
+### 6. Event Management Platform
+An event management application with event booking functionality using React.js and Spring Boot.
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Yogini1364&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Yogini1364\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yogini1364&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364&layout=compact&theme=tokyonight)
 
 ---
 
 ## 🔥 GitHub Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Yogini1364&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yogini1364\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Streak](https://streak-stats.demolab.com?user=Yogini1364&theme=tokyonight)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/Yogini1364](https://github.com/Yogini1364)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://linkedin.com/in/yogini-gulve-aa27242bb](https://linkedin.com/in/yogini-gulve-aa27242bb)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a> \</p>
+- LinkedIn: https://linkedin.com/in/yogini-gulve-aa27242bb
+- GitHub: https://github.com/Yogini1364
 
 ---
 
-\<h3 align="center">✨ Thanks for visiting my profile! ✨\</h3>
-
-\<h4 align="center">⭐ Feel free to explore my repositories and connect with me!\</h4>
+⭐ Thanks for visiting my profile!
+ isko fixed karke do

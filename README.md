@@ -1,85 +1,92 @@
-# Hi 👋, I'm Yogini Gulve
+\<h1 align="center">Hi 👋, I'm Yogini Gulve\</h1>
 
-### Java Full Stack Developer | Backend Developer | Software Developer
+\<h3 align="center">Java Full Stack Developer | Backend Developer | Software Developer\</h3>
 
-Building Practical Applications | Learning New Technologies | Solving Problems
+\<h3 align="center">Building Real World Projects 🚀\</h3>
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 BCA Graduate (2025).
-- 💻 Interested in Software Development and Backend Development.
+- 💻 Passionate about Software Development and Java Programming.
 - ☕ Working with Core Java and Advanced Java.
 - 🌱 Learning and improving my skills in Spring Boot and Hibernate.
-- 🗄️ Familiar with MySQL and Database Management.
-- ⚛️ Interested in Frontend Development using React.
-- 🚀 Building real-world projects to improve my development skills.
+- 🗄️ Interested in Database Management using MySQL.
+- ⚛️ Familiar with Frontend Development using React.js.
+- 🚀 Building practical applications and real-world projects.
 - 🎯 My goal is to become a skilled Software Developer.
 
 ---
 
 ## 🛠️ Languages and Tools
 
-- Java
-- Spring Boot
-- Hibernate
-- Spring MVC
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Bootstrap
-- Git
-- GitHub
-- Eclipse
-- VS Code
-- Postman
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,mysql,html,css,javascript,react,bootstrap,git,github,vscode,eclipse,postman](https://skillicons.dev/icons?i=java,spring,mysql,html,css,javascript,react,bootstrap,git,github,vscode,eclipse,postman)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/JAVA-CORE%20%26%20ADVANCED-orange?style=for-the-badge&logo=openjdk](https://img.shields.io/badge/JAVA-CORE%20%26%20ADVANCED-orange?style=for-the-badge\&logo=openjdk)" />
+&#x20; \<img src="[https://img.shields.io/badge/BACKEND-DEVELOPMENT-blue?style=for-the-badge](https://img.shields.io/badge/BACKEND-DEVELOPMENT-blue?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/SPRING%20BOOT-Framework-green?style=for-the-badge&logo=springboot](https://img.shields.io/badge/SPRING%20BOOT-Framework-green?style=for-the-badge\&logo=springboot)" />
+&#x20; \<img src="[https://img.shields.io/badge/PROJECTS-Development-purple?style=for-the-badge](https://img.shields.io/badge/PROJECTS-Development-purple?style=for-the-badge)" />
+\</p>
 
 ---
 
 ## 🚀 My Projects
 
 ### 1. Employee Management System
-An application focused on managing employee information and performing employee-related operations.
+
+- Application focused on managing employee information and records.
+- Tech Stack: Java.
 
 ### 2. Employee CRUD Application
-A full-stack application for managing employee records with frontend and backend integration.
+
+- Full-stack application for performing Create, Read, Update and Delete operations.
+- Frontend and Backend maintained separately.
 
 ### 3. Uber Application
-A project based on an online cab booking application concept.
+
+- Application based on an online cab booking platform concept.
+- Tech Stack: Java.
 
 ### 4. Zomato Application
-A project based on an online food ordering application concept.
 
-### 5. SamStack – Student Management System
-A student management application developed using Java, Spring Boot, MySQL and React.
+- Application based on an online food ordering platform concept.
 
-### 6. Event Management Platform
-An event management application with event booking functionality using React.js and Spring Boot.
+### 5. Event Management & Booking Platform
+
+- Application for managing events and handling event bookings.
+- Tech Stack: Java, Spring MVC, React.js, Spring Boot.
+
+### 6. Student Management System
+
+- Application designed to manage student information and records.
+- Tech Stack: Java, MySQL, HTML, CSS, JavaScript.
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Yogini1364&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364&layout=compact&theme=tokyonight)
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Yogini1364&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Yogini1364\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yogini1364\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/> \</p>
 
 ---
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Yogini1364&theme=tokyonight)
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Yogini1364&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yogini1364\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-- LinkedIn: https://linkedin.com/in/yogini-gulve-aa27242bb
-- GitHub: https://github.com/Yogini1364
+\<p align="center">   \<a href="[https://github.com/Yogini1364](https://github.com/Yogini1364)">     \<img src="[https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="[https://linkedin.com/in/yogini-gulve-aa27242bb](https://linkedin.com/in/yogini-gulve-aa27242bb)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a> \</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+\<h3 align="center">✨ Thanks for visiting my profile! ✨\</h3>
+
+\<h4 align="center">⭐ Feel free to explore my repositories and connect with me!\</h4>
